@@ -105,8 +105,8 @@ sequenceDiagram
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/Shanmuka-p/dex-amm-23P31A05H8.git
-    cd dex-amm-23p31a05h8
+    git clone https://github.com/sunil-polupalli/dex-amm-23P31A05O2.git
+    cd dex-amm-23P31A05O2
     ```
 
 2.  **Start the environment:**
